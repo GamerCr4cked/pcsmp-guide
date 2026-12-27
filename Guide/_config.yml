@@ -1,7 +1,7 @@
 title: PowerCoreSMP Guide
 description: "The official PowerCoreSMP player guide — cores, abilities, crafting, rituals, and server mechanics."
 baseurl: ""
-url: "https://pcsmp.gcr4cked.dpdns.org"
+url: "https://pcsmp.gcspace.xyz"
 markdown: kramdown
 kramdown:
   input: GFM
